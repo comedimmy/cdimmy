@@ -1,6 +1,6 @@
 # Slide 1：封面（約 15 秒）
 
-Hello everyone. | Today, I will share this paper about sports science, | called AI Coach. | It is from ACM Multimedia 2019.
+Hello everyone. | Today, I will share this paper about sports Tech, | called AI Coach. | It is from ACM Multimedia 2019.
 
 中文意思：大家早安。今天我要分享一篇叫 AI Coach 的論文，來自 2019 ACM 多媒體研討會。我是吳易軒，謝謝大家。
 小提醒：AI Coach 跟 Wu 放慢一點唸清楚就好。
