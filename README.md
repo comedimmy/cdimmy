@@ -1,18 +1,18 @@
 # Slide 1：封面（約 15 秒）
 
-Good morning, everyone. | Today, I will share a paper | called AI Coach. | It is from ACM Multimedia 2019. | My name is Yi-Xuan Wu. | Thank you for listening.
+Hello everyone. | Today, I will share this paper about sports science, | called AI Coach. | It is from ACM Multimedia 2019.
 
 中文意思：大家早安。今天我要分享一篇叫 AI Coach 的論文，來自 2019 ACM 多媒體研討會。我是吳易軒，謝謝大家。
 小提醒：AI Coach 跟 Wu 放慢一點唸清楚就好。
 # Slide 2：大綱（約 15 秒）
 
-Let's look at the outline. | First, I will introduce the problem. | Next, I will explain the methods. | Then, I will show the results. | Finally, I will share the conclusion.
+So, this is the outline. | First, I will introduce the problem. | Next, I will explain the methods. | Then, I will show the results. | Finally, I will share the conclusion.
 
 中文意思：我們先看大綱。第一，我會介紹問題；接著說明方法；然後展示結果；最後分享結論。
 小提醒：這幾句就是講義裡的 signposting，照著 First / Next / Then / Finally 走，聽眾會很跟得上。
 # Slide 3：前言（約 30 秒）
 
-First, why do we need an AI coach? | A real coach can be expensive | and hard to meet anytime. | Many sports apps also do not give | personal advice. | So, this paper builds an AI system | to help people train better.
+First, why do we need an AI coach? | A real professional coach may be expensive | and hard to meet anytime. | Many sports apps also do not give personal advice. | So, this paper builds an AI system | to help people train better.
 
 中文意思：第一，為什麼需要 AI 教練？真人教練可能很貴，也很難隨時見到。很多運動 App 也給不出個人化建議。所以這篇論文做了一個 AI 系統，幫大家練得更好。
 小提醒：personal 唸清楚，不用硬裝腔調。
@@ -24,18 +24,18 @@ Next, let's look at the methods. | First, the system finds body points | from sp
 小提醒：human pose estimation 算專有名詞，唸完停半秒再接下一句。
 # Slide 5：結果比較（約 40 秒）
 
-Now, let's compare the results. | Real coaches cost a lot of money, | so they are not easy to use every day. | Normal apps are cheap, | but they have weak feedback. | AI Coach is easier to use | and gives better personal help.
+As you can see, this table compares the results. | Real coaches cost a lot of money, | so they are not easy to use every day. | Normal apps are cheap, | but they have weak feedback. | AI Coach is easier to use | and gives better personal help.
 
 中文意思：現在比較結果。真人教練花費很高，平常不容易用。一般 App 便宜，但回饋比較弱。AI 教練比較好用，也能給更好的個人化幫助。
 小提醒：對照表格時，講到哪一欄就指一下或看一眼螢幕，不用整張表全唸。
 # Slide 6：討論與結論（約 30 秒）
 
-To conclude, | AI Coach can help people learn sports | in a smart way. | It still needs more tests | in real life. | Still, it shows a good future | for sports AI.
+To conclude, this slide shows three takeaways and gaps. | First, it improves accessibility | and helps people learn sports in a smart way. | It has also been validated, | but it still needs more tests in real life. | So, future work should expand to more sports | and handle camera occlusion.
 
 中文意思：總結來說，AI 教練能用聰明的方式幫人學運動。它在真實生活中還需要更多測試，不過已經展現出運動 AI 很好的未來。
 小提醒：still needs more tests 保留一點語氣，符合學術報告不把話說滿的習慣。
 # Slide 7：結尾（約 5 秒）
 
-That is all for my talk. | Thanks.
+That is all for my presentation. | Thanks.
 
 中文意思：我的報告到這裡，謝謝。
