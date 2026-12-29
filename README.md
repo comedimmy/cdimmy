@@ -24,7 +24,7 @@ Next, let's look at the methods. | First, the system finds body points | from sp
 小提醒：human pose estimation 算專有名詞，唸完停半秒再接下一句。
 # Slide 5：結果比較（約 40 秒）
 
-As you can see, this table compares the results. | Real coaches cost a lot of money, | so they are not easy to use every day. | Normal apps are cheap, | but they have weak feedback. | AI Coach is easier to use | and gives better personal help.
+As you can see in Figure 3, | this slide shows the results of AI Coach. | It was tested on 63 ski jump videos. | The system can mark bad poses, | like bent hips or crossed boards. | It also shows a score and example clips. | However, two good poses were marked as errors, | so pose estimation still has limits.
 
 中文意思：現在比較結果。真人教練花費很高，平常不容易用。一般 App 便宜，但回饋比較弱。AI 教練比較好用，也能給更好的個人化幫助。
 小提醒：對照表格時，講到哪一欄就指一下或看一眼螢幕，不用整張表全唸。
