@@ -30,7 +30,7 @@ As you can see in Figure 3, | this slide shows the results of AI Coach. | It was
 小提醒：對照表格時，講到哪一欄就指一下或看一眼螢幕，不用整張表全唸。
 # Slide 6：討論與結論（約 30 秒）
 
-To conclude, this slide shows three takeaways and gaps. | First, it improves accessibility | and helps people learn sports in a smart way. | It has also been validated, | but it still needs more tests in real life. | So, future work should expand to more sports | and handle camera occlusion.
+To conclude, | this slide shows three key points. | First, it improves accessibility | by using normal sports videos. | Second, the results look promising, | but no accuracy score is reported yet. | Finally, future work should cover more sports | and handle complex backgrounds.
 
 中文意思：總結來說，AI 教練能用聰明的方式幫人學運動。它在真實生活中還需要更多測試，不過已經展現出運動 AI 很好的未來。
 小提醒：still needs more tests 保留一點語氣，符合學術報告不把話說滿的習慣。
