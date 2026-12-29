@@ -39,3 +39,15 @@ To conclude, this slide shows three takeaways and gaps. | First, it improves acc
 That is all for my presentation. | Thanks.
 
 中文意思：我的報告到這裡，謝謝。
+
+有人問如果鏡頭被擋住 或是衣服太寬鬆怎麼辦
+That is a good question. | Right now, blocked views are a hard problem. | The model may miss some body points. | So, the system needs a clear camera view.
+
+有人問數據是多少
+This is a short demo paper, | so it does not report accuracy scores.
+
+有人問能不能取代真人教練
+No, I don't think it can fully replace a real coach. | It is good for basic practice at home. | For hard skills or safety, | a real coach is still better.
+
+有人問能不能應用在其他運動種類
+Yes, it can be used for other sports. | In this paper, they tested it on ski jumps. | But it still needs new videos | to train for different sports.
